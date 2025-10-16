@@ -10,6 +10,9 @@
     <!-- Vincular el manifest -->
     <link rel="manifest" href="pwa-ejemplo10c/manifest.json">
 
+    <!-- Icono para iOS -->
+    <link rel="apple-touch-icon" href="pwa-ejemplo10c/icons/icon-192x192.png">
+
     <!-- Color de la barra del navegador en móviles -->
     <meta name="theme_color" content="#2196f3">
 </head>
@@ -18,6 +21,12 @@
     <h1>Bienvenido a mi PWA</h1>
     <p>Se puede instalar como aplicación en tu celular</p>
     <button onclick="alert('Hola desde la PWA')">Click aquí</button>
+
+    <ul>
+        <li><a href="pwa-ejemplo10c/index.html">Inicio</a></li>
+        <li><a href="pwa-ejemplo10c/login.html">Iniciar sesión</a></li>
+    </ul>
+
 
     <!-- Registrar el Service Worker -->
     <script>
